@@ -1,0 +1,5 @@
+# Contraseñas inventadas para probar
+password123 -> Débil
+Ab1! -> Débil
+Ab1!xy -> Media
+Correcto-Caballo-7 -> Fuerte
